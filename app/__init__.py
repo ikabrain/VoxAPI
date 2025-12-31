@@ -1,0 +1,2 @@
+"""VoxAPI application package."""
+
